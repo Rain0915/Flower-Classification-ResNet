@@ -1,0 +1,12 @@
+model_WD0.0_DO0_BN1_ES0.pt
+              precision    recall  f1-score   support
+
+       daisy     0.9623    0.9808    0.9714       104
+   dandelion     0.9449    0.9677    0.9562       124
+        rose     0.9495    0.8393    0.8910       112
+   sunflower     0.9286    0.9681    0.9479        94
+       tulip     0.9076    0.9391    0.9231       115
+
+    accuracy                         0.9381       549
+   macro avg     0.9386    0.9390    0.9379       549
+weighted avg     0.9385    0.9381    0.9374       549

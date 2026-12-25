@@ -1,0 +1,6 @@
+tag: WD0.0_DO1_BN0_ES0
+best_val_acc: 0.9399
+best_epoch_by_acc: 10
+last_train_loss: 0.0597
+last_val_loss: 0.1972
+time_sec: 1004.2
